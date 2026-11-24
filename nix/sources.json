@@ -131,18 +131,6 @@
         "url": "https://github.com/nvim-telescope/telescope.nvim/archive/b923665e64380e97294af09117e50266c20c71c7.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
-    "ollama": {
-        "branch": "main",
-        "description": "A plugin for managing and integrating your ollama workflows in neovim.",
-        "homepage": "https://ollama.ai",
-        "owner": "nomnivore",
-        "repo": "ollama.nvim",
-        "rev": "4e3d7dfa9454fc4fd4751e167f7f6a44b93bf594",
-        "sha256": "sha256:1n5a9xgjmm4d8d6gpyb5392a5xhppqlyc90ljj9pqss3irbh7ivx",
-        "type": "tarball",
-        "url": "https://github.com/nomnivore/ollama.nvim/archive/4e3d7dfa9454fc4fd4751e167f7f6a44b93bf594.tar.gz",
-        "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
-    },
     "pack": {
         "branch": "v0.11.0",
         "description": "CLI for building apps using Cloud Native Buildpacks",

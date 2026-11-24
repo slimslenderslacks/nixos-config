@@ -341,7 +341,6 @@ in {
       # customVim.nvim-plenary # required for telescope
       # customVim.nvim-telescope
       customVim.nvim-gen
-      customVim.nvim-ollama
       customVim.vim-goyo
       customVim.vim-paredit
 

@@ -127,10 +127,6 @@ let sources = import ../../nix/sources.nix; in rec {
         name = "nvim-gen";
         src = sources.nvim-gen;
     };
-    nvim-ollama = vimUtils.buildVimPlugin {
-        name = "nvim-ollama";
-        src = sources.ollama;
-    };
 
     nvim-web-devicons = vimUtils.buildVimPlugin {
       name = "nvim-web-devicons";
