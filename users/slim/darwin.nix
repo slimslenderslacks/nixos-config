@@ -23,7 +23,7 @@
       "slack"
       "claude-code"
       "1password-cli"
-      "alfred"
+      "alfred@5"
       "logseq"
       "migsilva89/imark/imark"
     ];
