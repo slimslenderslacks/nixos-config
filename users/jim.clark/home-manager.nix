@@ -120,6 +120,8 @@ in {
     pkgs.awscli2
     pkgs.kubectl
 
+    pkgs.betterdisplay
+
   ] ++ (lib.optionals isDarwin [
     # This is automatically setup on Linux
     pkgs.cachix

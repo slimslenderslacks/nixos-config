@@ -32,7 +32,7 @@
       "slack"
       "claude-code"
       "1password-cli"
-      "alfred"
+      "alfred@5"
       {
         name = "logseq";
         args = { appdir = "~/Applications"; };
