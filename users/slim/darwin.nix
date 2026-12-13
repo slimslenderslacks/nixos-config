@@ -36,6 +36,16 @@
     ];
   };
 
+  # Global hotkeys. ctrl-option-cmd-{1,2} run the Shortcuts.app workflows
+  # that switch the monitor layout.
+  services.skhd = {
+    enable = true;
+    skhdConfig = ''
+      ctrl + alt + cmd - 1 : /usr/bin/shortcuts run "Monitors to Okta"
+      ctrl + alt + cmd - 2 : /usr/bin/shortcuts run "Monitors to Personal"
+    '';
+  };
+
   # The user should already exist, but we need to set this up so Nix knows
   # what our home directory is (https://github.com/LnL7/nix-darwin/issues/423).
   users.users.slim = {
