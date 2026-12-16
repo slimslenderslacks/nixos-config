@@ -243,6 +243,10 @@ in {
     };
   };
 
+  # Leave ~/.config/git/config unmanaged so it can be edited outside of nix.
+  # programs.git stays enabled so the git package is still installed.
+  xdg.configFile."git/config".enable = lib.mkForce false;
+
   programs.tmux = {
     enable = true;
     terminal = "xterm-256color";
