@@ -180,6 +180,10 @@ in {
     profileExtra = builtins.readFile ./bash_profile;
   };
 
+  # Leave ~/.bash_profile unmanaged so non-nix tools can edit it.
+  # It should source ~/.profile and ~/.bashrc (both still managed by home-manager).
+  home.file.".bash_profile".enable = lib.mkForce false;
+
   programs.starship.enable = true;
   programs.starship.settings = {
     add_newline = true;
