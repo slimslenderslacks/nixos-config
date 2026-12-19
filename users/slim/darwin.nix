@@ -26,6 +26,9 @@
       "alfred@5"
       "logseq"
       "migsilva89/imark/imark"
+      # SuperCollider.app: provides scsynth/sclang for the Overtone music
+      # stack. Needs CoreAudio, so it must be installed on the host.
+      "supercollider"
     ];
     brews = [
       "bash"

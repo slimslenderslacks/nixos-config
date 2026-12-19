@@ -127,6 +127,9 @@ in {
     pkgs.cachix
     pkgs.tailscale
     pkgs.pngpaste
+
+    # clojure/clj CLI for deps.edn-based Overtone projects (music stack).
+    pkgs.clojure
   ]) ++ (lib.optionals (isLinux && !isWSL) [
     pkgs.chromium
     pkgs.firefox
@@ -138,6 +141,12 @@ in {
   #---------------------------------------------------------------------
   # Env vars and dotfiles
   #---------------------------------------------------------------------
+
+  # scsynth lives inside the SuperCollider.app cask; Overtone looks for it
+  # on the PATH (music stack, darwin only).
+  home.sessionPath = lib.optionals isDarwin [
+    "/Applications/SuperCollider.app/Contents/Resources"
+  ];
 
   home.sessionVariables = {
     LANG = "en_US.UTF-8";
