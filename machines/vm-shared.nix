@@ -67,6 +67,13 @@ in {
     hosts = ["fd://" "tcp://0.0.0.0:2375"];
   };
 
+  # Podman, alongside docker. dockerCompat is left off because it conflicts
+  # with virtualisation.docker.enable (both provide a `docker` binary).
+  virtualisation.podman = {
+    enable = true;
+    defaultNetwork.settings.dns_enabled = true;
+  };
+
   # Select internationalisation properties.
   i18n.defaultLocale = "en_US.UTF-8";
 

@@ -54,6 +54,8 @@ in {
     pkgs.scc
     pkgs.eza
     pkgs.lazydocker
+    pkgs.podman
+    pkgs.podman-compose
     pkgs.procs
     pkgs.fzf
     pkgs.bat

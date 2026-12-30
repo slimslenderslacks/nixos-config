@@ -12,6 +12,8 @@
 
   users.users."jim.clark" = {
     isNormalUser = true;
+    # rootless podman needs subuid/subgid ranges
+    autoSubUidGidRange = true;
     home = "/home/jim.clark";
     extraGroups = [ "docker" "wheel" ];
     shell = pkgs.bash;

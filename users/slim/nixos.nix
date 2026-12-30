@@ -12,6 +12,8 @@
 
   users.users.slim = {
     isNormalUser = true;
+    # rootless podman needs subuid/subgid ranges
+    autoSubUidGidRange = true;
     home = "/home/slim";
     extraGroups = [ "docker" "wheel" ];
     shell = pkgs.bash;

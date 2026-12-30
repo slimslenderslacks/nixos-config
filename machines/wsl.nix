@@ -8,6 +8,12 @@
     startMenuLaunchers = true;
   };
 
+  # Podman for rootless containers (users set autoSubUidGidRange).
+  virtualisation.podman = {
+    enable = true;
+    defaultNetwork.settings.dns_enabled = true;
+  };
+
   nix = {
     package = pkgs.nixUnstable;
     extraOptions = ''
